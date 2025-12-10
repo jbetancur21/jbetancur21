@@ -10,9 +10,8 @@
 
 - 🌱 I’m Working on API Python developments.
 
-- 🤝 I’m passionate for software architecture.
+- 🤝 I’m passionate for Data Science.
 
-- 🌱 I’m currently learning AWS
 
 <br/>
 <h3 align="center" > <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="30" height="30" style="margin-right: 10px;">Connect with me 🤝 </h3>
